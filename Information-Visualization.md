@@ -4,5 +4,15 @@ Data can be visualized in various ways, below we have mentioned a collaborative 
 
 I have classified the Visualization into multiple categories which can be depicted as shown below:-
 
-Visualizations
- -Charts
+Visualization Classification
+
+  - Charts
+  - Time Series
+  - Map
+  - Flow
+  - Matrix
+  - Network
+  - Hierarchy
+  - Infographics
+  - Multiple
+  - Physical
