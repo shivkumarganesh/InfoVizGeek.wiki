@@ -17,4 +17,4 @@ Visualization Classification
   - Multiple
   - Physical
 
-Each of this could be further classified according to dimensions that can be represented by them. Each individuals also have a set of graphs/charts/visualizations associated with them and can enable us to 
+Each of this could be further classified according to dimensions that can be represented by them. Each individuals also have a set of graphs/charts/visualizations associated with them and can enable us to choose better ways in which certain data could be visualized.
