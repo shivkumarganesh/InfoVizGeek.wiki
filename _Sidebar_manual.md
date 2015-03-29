@@ -1,4 +1,4 @@
-* Visualization Classification
+* Viz Classification
   * Charts
   * Maps
   * Time Series
