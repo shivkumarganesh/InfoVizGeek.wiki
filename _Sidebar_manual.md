@@ -1,3 +1,4 @@
+[Viz Home](https://github.com/shivkumarganesh/InfoVizGeek/blob/master/README.md)
 * Viz Classification
   * Charts
   * Maps
