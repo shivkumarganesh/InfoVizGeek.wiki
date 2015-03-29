@@ -1,4 +1,4 @@
-[Viz Home](https://github.com/shivkumarganesh/InfoVizGeek/blob/master/README.md)
+* [Viz Home](https://github.com/shivkumarganesh/InfoVizGeek/wiki)
 * Viz Classification
   * Charts
   * Maps
@@ -11,14 +11,14 @@
   * Multiple
   * Physical
 * Frameworks based on Languages
-  * C
-  * Java
-  * JavaScript
-  * Flash
-  * Processing
-  * Python
-  * Ruby
-  * R
+  * [C](https://github.com/shivkumarganesh/InfoVizGeek/wiki/C)
+  * [Java](https://github.com/shivkumarganesh/InfoVizGeek/wiki/Java)
+  * [JavaScript](https://github.com/shivkumarganesh/InfoVizGeek/wiki/JavaScript)
+  * [Flash](https://github.com/shivkumarganesh/InfoVizGeek/wiki/Flash)
+  * [Processing](https://github.com/shivkumarganesh/InfoVizGeek/wiki/Processing)
+  * [Python](https://github.com/shivkumarganesh/InfoVizGeek/wiki/Python)
+  * [Ruby](https://github.com/shivkumarganesh/InfoVizGeek/wiki/Ruby)
+  * [R](https://github.com/shivkumarganesh/InfoVizGeek/wiki/R)
 * Tools
   * TileMill
   * Spss
